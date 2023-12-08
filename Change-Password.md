@@ -107,7 +107,7 @@ POST /user/change-self-password
 {
   "password": string; // user current password
   "newPassword": string; // user new password
-  "repeatNewPassword: string; // user repeated new password for validation purposes
+  "repeatNewPassword": string; // user repeated new password for validation purposes
 }
 ```
 
