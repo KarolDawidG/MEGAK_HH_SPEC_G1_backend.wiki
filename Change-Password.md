@@ -26,7 +26,7 @@ Otherwise it will return an error message
     "error": string, // error type
     "statusCode": 400 // status code
 }
-
+```
 ### Usage exmaple
 * **URL**: /user/change-password
 * **Method**: POST
