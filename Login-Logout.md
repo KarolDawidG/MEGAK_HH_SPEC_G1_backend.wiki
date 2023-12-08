@@ -2,7 +2,7 @@
 
 ## Login
 ### Endpoint description
-Using this enpoint to authenticate and log in an User.<br/>
+You can use this endpoint to authenticate and log in an User to application. It's using browser cookies to store session token.<br/>
 
 ### Method and URL
 ```
@@ -71,5 +71,43 @@ User {
 }
 ```
 
-## Logout Endpoint
-Using this endpoint you can log out an User
+## Logout
+You can use this endpoint to log out an User from application.<br/>
+
+### Method and URL
+```
+GET /auth/logout
+```
+
+### Request Response
+Deppending on user login state, this endpoint can return one of the following:
+* If user was logged:
+```typescript
+{
+    "message": string; // Logout message
+}
+```
+* If user was not logged:
+```typescript
+{
+    "message": string; // Error message, 
+    "statusCode": number; // Response status code
+}
+```
+
+### Usage exmaple
+* **URL**: /auth/logout
+* **Method**: GET
+* [Successful logout] **Response**:
+```JSON
+{
+    "message": "Zostałeś pomyślnie wylogowany z aplikacji."
+}
+```
+* [Logout failed] **Response**:
+```JSON
+{
+    "message": "Unauthorized",
+    "statusCode": 401
+}
+```
