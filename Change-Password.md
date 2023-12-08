@@ -102,6 +102,9 @@ Using this endpoint you can allow user to change password by him self, from acco
 ```
 POST /user/change-self-password
 ```
+> [!note]
+> After password change user will be loged out from application.
+
 ### Request Body
 ```typescript
 {
@@ -113,3 +116,34 @@ POST /user/change-self-password
 
 ### Request Response
 If password was change successful, this endpoint will send an email with information about password change. If changing will fail on one of the level's it will return error message
+```typescript
+{
+    "message": string; // error message
+    "statusCode": number; // status code
+}
+```
+
+### Usage exmaple
+* **URL**: /user/change-self-password
+* **Method**: POST
+* **Request Body**: 
+```JSON
+{
+    "currentPassword": "admin1",
+    "newPassword": "admin",
+    "repeatNewPassword": "admin"
+}
+```
+* [Successful] **Response**: 
+```JSON
+{
+    "message": "Zostałeś pomyślnie wylogowany z aplikacji."
+}
+```
+* [Failed] **Response**:
+```JSON
+{
+    "message": "Internal Server Error",
+    "statusCode": 500
+}
+```
