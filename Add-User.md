@@ -1,10 +1,10 @@
 # Add user to database
 This API comes with two ednpoints to add special users (HR and admins).
 
-## Add HR
 ### Required role
 > Admin
 
+## Add HR
 ### Endpoint description
 This endpoint is used to create a new HR user with profile. Same as student account, this one must be activated using registration link from email message.
 
@@ -49,10 +49,12 @@ POST /user/add-hr
 * **Method**: POST
 * **Request Body**: 
 ```JSON
+{
   "email": "example@email.com",
   "fullName": "John Example",
   "company": "Example Company SA",
   "maxReservedStudents": 10
+}
 ```
 * **Response**:
 ```JSON
@@ -74,3 +76,58 @@ POST /user/add-hr
   }
 }
 ```
+
+
+## Add Admin
+### Endpoint description
+This endpoint is used to create a new administrator user. Same as student account, this one must be activated using registration link from email message.
+
+### Method and URL
+```
+POST /user/add-admin
+```
+
+### Request Body
+```typescript
+{
+  "email": string, // User email address
+}
+```
+
+### Request Response
+```typescript
+{
+  User: {
+    id: string, // User ID
+    email: string, // User email address
+    token: string, // User token
+    isActive: boolean, // Account activation status
+    role: number, // User role
+    pwdHash: string, // User password hash
+  }
+}
+```
+
+### Usage exmaple
+* **URL**: /user/add-admin
+* **Method**: POST
+* **Request Body**: 
+```JSON
+{
+  "email": "example@email.com"
+}
+```
+* **Response**:
+```JSON
+{
+  "User": {
+    "id": "U1234-1234-1234-1234",
+    "email": "example@email.com",
+    "token": "412412420125mdfaiofa4a25",
+    "isActive": false,
+    "role": 2,
+    "pwdHash": "",
+  }
+}
+```
+
