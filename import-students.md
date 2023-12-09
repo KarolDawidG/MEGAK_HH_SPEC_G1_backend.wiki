@@ -1,6 +1,9 @@
 # Import users to database
 Using this endpoint you will be able to import users to database.
 
+### Required role
+> Admin
+
 ### Method and URL
 ```
 POST /user/import
