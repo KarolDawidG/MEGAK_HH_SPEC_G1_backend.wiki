@@ -46,7 +46,7 @@ Otherwise it will return an error message
 }
 ```
 > [!warning]
-> There is more than one error message, content of the error message can by different depending on situation
+> There is more than one error message, content of the message can by different depends on situation
 
 ## Change Password - Password change link
 ### Endpoint description
@@ -92,7 +92,7 @@ If password change was successful it will only return status code 200
 }
 ```
 > [!warning]
-> There is more than one error message, content of the error message can by different depending on situation
+> There is more than one error message, content of the message can by different depends on situation
 
 ## User Self change password
 ### Endpoint description
