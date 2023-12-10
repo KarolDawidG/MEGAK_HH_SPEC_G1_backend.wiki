@@ -14,10 +14,10 @@ POST /user/import
 [
   StudentImportFormatInterface {
     email: string,  // User email address
-    courseCompletion: string,  // Course completion degree
-    courseEngagement: string,  // Course engagement degree
-    projectDegree: string,  // Project degree
-    teamProjectDegree: string,  // Team project degree
+    courseCompletion: number,  // Course completion degree
+    courseEngagement: number,  // Course engagement degree
+    projectDegree: number,  // Project degree
+    teamProjectDegree: number,  // Team project degree
     bonusProjectUrls: string[],  // Bonus project degree
   },
   ...
@@ -31,11 +31,11 @@ Returns object with two lists of approved and declined users.
   approved: StudentImportFormatInterface[],
   rejected: StudentsImportJsonInterface {
     email: string,
-    courseCompletion: string,
-    courseEngagement: string,
-    projectDegree: string,
-    teamProjectDegree: string,
-    bonusProjectUrls: string,
+    courseCompletion: number,
+    courseEngagement: number,
+    projectDegree: number,
+    teamProjectDegree: number,
+    bonusProjectUrls: string[],
     message?: string,
   }[];
 }
@@ -52,10 +52,10 @@ You can obtain example file data from [here](https://www.dropbox.com/scl/fi/t2yj
 [
  {
     "email": "example@email.com",
-    "courseCompletion": "5",
-    "courseEngagement": "5",
-    "projectDegree": "5",
-    "teamProjectDegree": "5",
+    "courseCompletion": 5,
+    "courseEngagement": 5,
+    "projectDegree": 5,
+    "teamProjectDegree": 5,
     "bonusProjectUrls": [
        "https://github.com/project1_url",
        "https://github.com/project2_url",
@@ -63,10 +63,10 @@ You can obtain example file data from [here](https://www.dropbox.com/scl/fi/t2yj
   },
   {
     "email": "example@email.com",
-    "courseCompletion": "5",
-    "courseEngagement": "5",
-    "projectDegree": "5",
-    "teamProjectDegree": "5",
+    "courseCompletion": 5,
+    "courseEngagement": 5,
+    "projectDegree": 5,
+    "teamProjectDegree": 5,
     "bonusProjectUrls": [
        "https://github.com/project1_url",
        "https://github.com/project2_url",
@@ -80,10 +80,10 @@ You can obtain example file data from [here](https://www.dropbox.com/scl/fi/t2yj
   "approved": [
     {
       "email": "example@email.com",
-      "courseCompletion": "5",
-      "courseEngagement": "5",
-      "projectDegree": "5",
-      "teamProjectDegree": "5",
+      "courseCompletion": 5,
+      "courseEngagement": 5,
+      "projectDegree": 5,
+      "teamProjectDegree": 5,
       "bonusProjectUrls": [
         "https://github.com/project1_url",
         "https://github.com/project2_url",
@@ -93,10 +93,10 @@ You can obtain example file data from [here](https://www.dropbox.com/scl/fi/t2yj
   "rejected": [
     {
       "email": "example@email.com",
-      "courseCompletion": "5",
-      "courseEngagement": "5",
-      "projectDegree": "5",
-      "teamProjectDegree": "5",
+      "courseCompletion": 5,
+      "courseEngagement": 5,
+      "projectDegree": 5,
+      "teamProjectDegree": 5,
       "bonusProjectUrls": [
          "https://github.com/project1_url",
          "https://github.com/project2_url",
