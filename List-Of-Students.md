@@ -37,6 +37,7 @@ Returns array of two elements. The first one is array of students and the second
 ```typescript
 [
   studentsList[]: {
+    user_ID: string  // User ID
     firstName: string,  // User first name
     lastName: string,  // User last name
     expectedWorkType: number,  // Expected work type
@@ -63,6 +64,7 @@ Returns array of two elements. The first one is array of students and the second
 [
   "studentsList": [
     {
+      "user_ID": "U1234-1234-1234-1234",
       "firstName": "John",
       "lastName": "Example",
       "expectedWorkType": 0,
