@@ -64,7 +64,7 @@ Returns array of two elements. The first one is array of students and the second
 [
   "studentsList": [
     {
-      "user_ID": "U1234-1234-1234-1234",
+      "userId": "U1234-1234-1234-1234",
       "firstName": "John",
       "lastName": "Example",
       "expectedWorkType": 0,
