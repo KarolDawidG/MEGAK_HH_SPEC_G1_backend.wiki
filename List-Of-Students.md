@@ -8,6 +8,9 @@ GET /student/list?page=1
 > [!warning]
 > The page attribute in search query is required and cannot be lower than 1
 
+> [!warning]
+> Users without profile data will not be displayed in list
+
 ### Filters
 You can filter requested data, by adding additional attributes to search query. Bellow is list of all avalaible filter options.
 
