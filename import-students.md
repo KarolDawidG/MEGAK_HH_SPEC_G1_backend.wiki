@@ -14,11 +14,11 @@ POST /user/import
 [
   StudentImportFormatInterface {
     email: string,  // User email address
-    courseCompletion: number,  // Course completion degree
-    courseEngagement: number,  // Course engagement degree
-    projectDegree: number,  // Project degree
-    teamProjectDegree: number,  // Team project degree
-    bonusProjectUrls: string[],  // Bonus project degree
+    courseCompletion: number | string,  // Course completion degree
+    courseEngagement: number | string,  // Course engagement degree
+    projectDegree: number | string,  // Project degree
+    teamProjectDegree: number | string,  // Team project degree
+    bonusProjectUrls: string,  // Bonus project degree
   },
   ...
 ]
@@ -31,11 +31,11 @@ Returns object with two lists of approved and declined users.
   approved: StudentImportFormatInterface[],
   rejected: StudentsImportJsonInterface {
     email: string,
-    courseCompletion: number,
-    courseEngagement: number,
-    projectDegree: number,
-    teamProjectDegree: number,
-    bonusProjectUrls: string[],
+    courseCompletion: number | string,
+    courseEngagement: number | string,
+    projectDegree: number | string,
+    teamProjectDegree: number | string,
+    bonusProjectUrls: string,
     message?: string,
   }[];
 }
