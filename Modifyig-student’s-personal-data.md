@@ -3,27 +3,41 @@ This endpoint is used to modify student’s personal data. Modification of data 
 # Method and URL
 ```PATCH student/student-profile```
 ## Request Body
-```v
+```c
 {
-	email: string, // User’s email adress
-	phoneNumber: string, // User’s phone numer
-	firstName: string,  // User’s first name
-	lastName: string,  // User’s last name
-	githubName: string, //User’s github login
-	bio: string, // Short bio information
-	expectedWorkType: workTypeEnum,  // Expected work type
-	targetWorkCity: string,  // Target work city
-	expectedContractType: contractTypeEnum,  // Expected contract type
-	expectedSalary: string,  // Expected salary
-	canTakeApprenticeship: boolean, // Can take apprenticeship
-	monthsOfCommercialExperience: string, // Months of commercial work experience
-	education: string, //Education description
-	workExperience: string, //Work experiance description
-	courses: string, // Training & courses
-	portfolioUrl: string [], //Url links to individual projects portfolio
-	bonusProjectUrl: string [] //Url links to team project
+	"email": string, // User’s email adress
+	"phoneNumber": string, // User’s phone numer
+	"firstName": string,  // User’s first name
+	"lastName": string,  // User’s last name
+	"githubName": string, //User’s github login
+	"bio": string, // Short bio information
+	"expectedWorkType": workTypeEnum,  // Expected work type
+	"targetWorkCity": string,  // Target work city
+	"expectedContractType": contractTypeEnum,  // Expected contract type
+	"expectedSalary": string,  // Expected salary
+	"canTakeApprenticeship": boolean, // Can take apprenticeship
+	"monthsOfCommercialExperience": string, // Months of commercial work experience
+	"education": string, //Education description
+	"workExperience": string, //Work experiance description
+	"courses": string, // Training & courses
+	"portfolioUrl": string [], //Url links to individual projects portfolio
+	"bonusProjectUrl": string [] //Url links to team project
 }
 ```
+where:
+* `workTypeEnum` can take the following values:
+  * 0 = No Preferences
+  * 1 = On Site
+  * 2 = Relocation
+  * 3 = Remote
+  * 4 = Hybrid
+
+* `contractTypeEnum` can take the following values:
+  * 0 = No Preferences
+  * 1 = UoP
+  * 2 = B2B
+  * 3 = UZorUoD
+
 ## Request Response
 
 #### From the perspective of class-validator, field validation occurs for:
@@ -99,6 +113,14 @@ This endpoint is used to modify student’s personal data. Modification of data 
   "statusCode": 406
 }
 ```
+* In case of a server error:
+```json
+{
+	"message": "Internal Server Error",
+	"statusCode": 500
+}
+```
+
 ### Example Response, if the fields provided for the update are correctly updated
 ```json
 {
