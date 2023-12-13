@@ -14,7 +14,7 @@ GET /student/list?page=1
 ### Filters
 You can filter requested data, by adding additional attributes to search query. Bellow is list of all avalaible filter options.
 
-1. **cc** - Course completion degree, takes an array of numbers, for example `cc=1,2,3` allows you to choose all users with course completion degree between 1 and 3.
+1. **cc** - Course completion degree, takes an array of numbers, for example `cc=1` allows you to choose all users with course completion degree higher than 1.
 2. **ce** - Course Engagement degree, takes an array of numbers, works like `cc`
 3. **pd** - Project Degree, takes an array of numbers, works like `cc`
 4. **tpd** - Team Project Degree, takes an array of number, works like `cc`
