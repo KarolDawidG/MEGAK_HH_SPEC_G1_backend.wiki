@@ -35,7 +35,7 @@ You can filter requested data, by adding additional attributes to search query. 
 11. **page** - Select Page, takes number
 12. **pitems** - Students Per page, takes number, by default it's set to 15 and takes max value of 90
 
-> [!information]
+> [!important]
 > Following arguments are not implemented yet.
 13. **ord** - List order by column number, takes one of the following:
 * 0 = userId
