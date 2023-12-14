@@ -103,3 +103,67 @@ Returns array of two elements. The first one is array of students and the second
   250
 ]
 ```
+
+# Getting list of students added to conversation
+This Enpoint allows you download users added to conversation by current logged user.
+### Method and URL
+```
+GET /student/conversation-list
+```
+### Filters
+You can filter requested data, by adding additional attributes to search query. Bellow is list of all avalaible filter options.
+1. **srch** - Search string, used to serach by city name
+
+### Request Response
+Returns array of two elements. The first one is array of students and the second one is number of records in database.
+```typescript
+[
+  studentsConversationList[]: {
+    userId: string,  // User ID
+    fullName: string,  // User first + last name
+    expectedWorkType: number,  // Expected work type
+    targetWorkCity: string,  // Target work city
+    expectedContractType: number,  // Expected contract type
+    expectedSalary: number,  // Expected salary
+    canTakeApprenticeship: 0 | 1 (boolean/number), // Can take apprenticeship
+    monthsOfCommercialExperience: number, // Months of user commercial experience
+    projectDegree: number, // Project degree
+    teamProjectDegree: number, // Team project degree
+    courseCompletion: number, // Course completion degree
+    courseEngagemnet: number, // Course engagement degree
+    reservedTo: date, // User reserved to date in zulu time
+    githubUserName: string, // User github username
+  },
+  number // Total DB records count
+]
+```
+
+### Usage exmaple
+* **URL**: /student/conversation-list?page=1
+* **Method**: GET
+
+* **Response**:
+```JSON
+[
+  "studentsList": [
+    {
+      "userId": "U1234-1234-1234-1234",
+      "firstName": "John",
+      "lastName": "Example",
+      "expectedWorkType": 0,
+      "targetWorkCity": "Warsaw",
+      "expectedContractType": 0,
+      "expectedSalary": 1000,
+      "canTakeApprenticeship": 1,
+      "monthsOfCommercialExperience": 20,
+      "projectDegree": 5,
+      "teamProjectDegree": 5,
+      "courseCompletion": 5,
+      "courseEngagemnet": 5,
+      "reservedTo": "2023-12-02T19:00:00.000Z",
+      "githubUserName": "ExampleUser"
+    },
+  ],
+  250
+]
+```
