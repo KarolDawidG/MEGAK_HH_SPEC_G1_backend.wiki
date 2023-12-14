@@ -112,7 +112,46 @@ GET /student/conversation-list
 ```
 ### Filters
 You can filter requested data, by adding additional attributes to search query. Bellow is list of all avalaible filter options.
-1. **srch** - Search string, used to serach by city name
+
+1. **cc** - Course completion degree, takes an array of numbers, for example `cc=1` allows you to choose all users with course completion degree higher than 1.
+2. **ce** - Course Engagement degree, takes an array of numbers, works like `cc`
+3. **pd** - Project Degree, takes an array of numbers, works like `cc`
+4. **tpd** - Team Project Degree, takes an array of number, works like `cc`
+5. **ewt** - Work type, takes array of the following values:
+* 0 = No Preferences
+* 1 = On Site
+* 2 = Relocation
+* 3 = Hybrid
+6. **ect** - Contract type, takes array of the following values:
+* 0 = No Preferences
+* 1 = UoP
+* 2 = B2B
+* 3 = UZorUoD
+7. **es** - Expected salary, takes an array of two values, first is a lower border and second is upper
+8. **cta** - Can Take Apprenticeship, if set to any value works as true, using this option you will see only users who agree to take apprenticeship.
+9. **moce** - Moths of minimal commercial experience, takes number of months
+10. **srch** - Search string, used to serach by city name
+11. **page** - Select Page, takes number
+12. **pitems** - Students Per page, takes number, by default it's set to 15 and takes max value of 90
+
+> [!important]
+> Following arguments are not implemented yet.
+13. **ord** - List order by column number, takes one of the following:
+* 0 = userId
+* 1 = firstName
+* 2 = lastName
+* 3 = expectedWorkType
+* 4 = targetWorkCity
+* 5 = expectedContractType
+* 6 = expectedSalary
+* 7 = canTakeApprenticeship
+* 8 = monthsOfCommercialExperience
+* 9 = projectDegree
+* 10 = teamProjectDegree
+* 11 = courseCompletion
+* 12 = courseEngagement
+14. **asc** - Enable ascending sort order, by default set to descending
+
 
 ### Request Response
 Returns array of two elements. The first one is array of students and the second one is number of records in database.
