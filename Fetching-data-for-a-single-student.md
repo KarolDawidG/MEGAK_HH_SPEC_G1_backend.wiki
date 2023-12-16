@@ -51,7 +51,11 @@ Whereas, in case of a server error:
 		"student_COURSES": string,
 		"user_EMAIL": string,
 		"bonusProjectUrls": string,
-		"portfolioUrls": string
+		"portfolioUrls": string,
+                "courseCompletion": number,
+		"courseEngagement": number,
+		"projectDegree": number,
+		"teamProjectDegree": number
 	}
 }
 ```
@@ -92,7 +96,11 @@ where:
 		"student_COURSES": "course1, course2, course3, …., course n",
 		"user_EMAIL": "example@exampl.com",
 		"bonusProjectUrls": "https://github.com/project_BE,https://github.com/project_FE",
-		"portfolioUrls": "https://example.com/url1,https://example.com/url2,https://example.com/url3,https://example.com/url4,https://forexample.com/url1,https://forexample.com/url2,https://forexample.com/url3"
+		"portfolioUrls": "https://example.com/url1,https://example.com/url2,https://example.com/url3,https://example.com/url4,https://forexample.com/url1,https://forexample.com/url2,https://forexample.com/url3",
+                "courseCompletion": 4,
+		"courseEngagement": 4,
+		"projectDegree": 3,
+		"teamProjectDegree": 4
 	}
 }
 ```
